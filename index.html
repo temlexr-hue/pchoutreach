@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Private Invitation</title>
+  <style>
+    body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background:#fff; color:#111; margin:0; padding:24px; }
+    .container { max-width:780px; margin:0 auto; }
+    header { text-align:center; margin-bottom:18px; }
+    h1 { margin:0; font-size:28px; }
+    h2 { margin:8px 0 14px 0; font-size:18px; color:#1a3a6b; }
+    .subtitle { text-align:center; color:#333; margin-bottom:18px; font-weight:600; }
+    .section { margin-bottom:16px; }
+    .section h3 { margin:0 0 8px 0; font-size:16px; color:#1a3a6b; }
+    ul { margin:8px 0 12px 18px; }
+    .package { border-left:4px solid #1a3a6b; padding:10px 12px; background:#fbfdff; margin-bottom:10px; border-radius:3px; }
+    .form-line { margin:10px 0; }
+    label { display:block; font-weight:600; margin-bottom:6px; }
+    .underline-input { 
+      display:block; width:100%; border:0; border-bottom:2px solid #ccc; padding:6px 4px; font-size:15px; outline:none; 
+    }
+    .note { font-size:13px; color:#444; margin-top:6px; }
+    .btn { display:inline-block; background:#1a3a6b; color:white; padding:10px 14px; border-radius:4px; text-decoration:none; border:none; cursor:pointer; }
+    footer { margin-top:18px; font-size:13px; color:#444; border-top:1px solid #eee; padding-top:12px; }
+    .right { text-align:right; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Private Invitation</h1>
+      <div class="subtitle"><strong>Exclusive Selection — Guidelines &amp; Package Options</strong></div>
+    </header>
+
+    <div class="section">
+      <p>You received this link because you were privately selected. Please read the short guidelines first, then choose the package you were invited to.</p>
+    </div>
+
+    <div class="section">
+      <h3>Quick Guidelines</h3>
+      <ul>
+        <li><strong>Read carefully:</strong> This link explains the available package tiers and the next steps.</li>
+        <li><strong>Confirm within 48 hours:</strong> Use the confirmation form at the bottom to secure your spot.</li>
+        <li><strong>Verification:</strong> We will verify the details you submit and confirm your package assignment.</li>
+        <li><strong>Final confirmation:</strong> After verification you will receive an official confirmation message with delivery or credit details.</li>
+        <li><strong>Important:</strong> This invite is private — please do not forward this link publicly. If you need to confirm authenticity, reply to the official message you received or contact the address below.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>Package Options (choose the one shown in your invite)</h3>
+      <p>Each package contains specific perks. The package listed in your invite is the one you are eligible for — follow the form below to confirm.</p>
+
+      <div class="package"><strong>Bronze Package</strong><br>
+        Recognition as a selected participant.<br>
+        Small gift credit or token (digital credit or voucher).<br>
+        Priority in smaller draw pools.<br>
+        <em>Approx. selection visibility:</em> Many selected participants — bronze packages are more common within the private pool.
+      </div>
+
+      <div class="package"><strong>Silver Package</strong><br>
+        Higher-value credit or voucher.<br>
+        Early access to special offers or additional draws.<br>
+        Faster verification and delivery priority over Bronze.<br>
+        <em>Approx. selection visibility:</em> Moderate number of selected participants — higher priority than Bronze.
+      </div>
+
+      <div class="package"><strong>Gold Package</strong><br>
+        Largest credit or high-value physical prize.<br>
+        Direct support line for assistance and fast delivery.<br>
+        Highest verification priority and exclusive extras.<br>
+        <em>Approx. selection visibility:</em> Limited number of seats — Gold is the most exclusive tier in the private selection.
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>What Happens After You Confirm</h3>
+      <p>We verify the details you submit and the package you're eligible for.</p>
+      <p>If everything checks out we send a formal confirmation and estimated delivery/credit timeline.</p>
+      <p>If we need additional documents for verification we will request them directly from the official contact channels.</p>
+    </div>
+
+    <div class="section">
+      <h3>Confirm Your Details</h3>
+      <p>Complete this confirmation form within 48 hours to keep your selection active.</p>
+
+      <form method="POST" action="">
+        <div class="form-line">
+          <label for="fullname">Full Name:</label>
+          <input id="fullname" class="underline-input" type="text" name="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <!-- Phone removed per your instruction -->
+
+        <div class="form-line">
+          <label for="email">Email:</label>
+          <input id="email" class="underline-input" type="email" name="email" placeholder="Enter your email (required)" required>
+        </div>
+
+        <div class="form-line">
+          <label for="address">Delivery Address (if physical prize):</label>
+          <input id="address" class="underline-input" type="text" name="address" placeholder="Enter your delivery address">
+        </div>
+
+        <div class="form-line">
+          <button class="btn" type="submit">Submit Confirmation</button>
+        </div>
+      </form>
+      <p class="note"><strong>Note:</strong> The package shown in your invitation is the one you are eligible for. These fields are used only to verify your selection. We will contact you by email from the official address below.</p>
+    </div>
+
+    <div class="section">
+      <p><strong>Copy Link</strong></p>
+      <p class="right"><button class="btn" onclick="copyLink()">Copy Invitation Link</button></p>
+    </div>
+
+    <div class="section">
+      <h3>Contacts &amp; Authenticity</h3>
+      <p>If you need to verify this invitation, contact our official address and reply to the original message you received.</p>
+      <p>• Email: <strong>pchliaison@gmail.com</strong></p>
+    </div>
+
+    <footer>
+      <p>© Publishers Clearing House. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function copyLink() {
+      navigator.clipboard?.writeText(location.href).then(()=>{
+        alert('Link copied to clipboard');
+      }).catch(()=>{
+        alert('Could not copy link — please copy the URL manually.');
+      });
+    }
+  </script>
+</body>
+</html>
